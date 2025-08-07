@@ -1,0 +1,28 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(78, 51, 150);
+    color: aliceblue;
+    
+}
+h1{
+    font: 200px;
+color: rgb(118, 169, 214);
+}
+img{
+    border-radius: 30px;
+width: 450px;
+}
+h2{
+    font-size: medium;
+    color: rgb(3, 22, 39);
+}
+ul{
+    
+    font-family: sans-serif;
+    color: black;  
+}
+ol{
+    
+    font-family: sans-serif;
+    color: black;
+}
